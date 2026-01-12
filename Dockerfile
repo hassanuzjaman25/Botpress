@@ -1,3 +1,4 @@
 FROM botpress/server:latest
 
-EXPOSE 3000
+ENV PORT=10001
+EXPOSE 10001
